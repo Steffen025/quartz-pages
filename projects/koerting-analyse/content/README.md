@@ -16,7 +16,7 @@ tags:
 > [!info] Projekt-Kontext
 > **Projekt:** Transformation der Körting Institut Skool Community zum zentralen Hub
 > **Erstellt:** 2026-01-28
-> **Kontext:** KI Café Session - Business Case Analyse mit PAI
+> **Kontext:** KI Café Session - Business Case Analyse
 
 ---
 
@@ -82,6 +82,6 @@ koerting-business-lounge-analyse/
 
 ---
 
-*Erstellt mit PAI (Personal AI Infrastructure) - jeremAIah*
+*Erstellt mit [jeremAIah](https://jeremaiah.ai)*
 
 #project #koerting #skool #community #strategy

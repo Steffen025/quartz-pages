@@ -1,17 +1,55 @@
-# Quartz v4
+# Quartz Pages
 
-> “[One] who works with the door open gets all kinds of interruptions, but [they] also occasionally gets clues as to what the world is and what might be important.” — Richard Hamming
+Multi-project Quartz setup for sharing Obsidian-enhanced documentation with clients.
 
-Quartz is a set of tools that helps you publish your [digital garden](https://jzhao.xyz/posts/networked-thought) and notes as a website for free.
+## Structure
 
-🔗 Read the documentation and get started: https://quartz.jzhao.xyz/
+```
+quartz-pages/
+├── projects/
+│   └── koerting-analyse/       # Körting Business Lounge Analysis
+│       ├── content/            # Markdown files
+│       ├── index.md            # Landing page
+│       └── quartz.config.ts    # Project-specific config
+├── build.sh                    # Build script for projects
+└── quartz/                     # Shared Quartz installation
+```
 
-[Join the Discord Community](https://discord.gg/cRFFHYye7t)
+## Usage
 
-## Sponsors
+### Build a project
 
-<p align="center">
-  <a href="https://github.com/sponsors/jackyzha0">
-    <img src="https://cdn.jsdelivr.net/gh/jackyzha0/jackyzha0/sponsorkit/sponsors.svg" />
-  </a>
-</p>
+```bash
+./build.sh <project-name>
+
+# Example:
+./build.sh koerting-analyse
+```
+
+### Deploy to Cloudflare Pages
+
+```bash
+# Create project (once)
+wrangler pages project create <project-name> --production-branch v4
+
+# Deploy
+wrangler pages deploy public --project-name <project-name>
+```
+
+### Add a new project
+
+1. Create folder: `projects/<project-name>/`
+2. Add content: `projects/<project-name>/content/*.md`
+3. Add landing page: `projects/<project-name>/index.md`
+4. Copy and customize: `projects/<project-name>/quartz.config.ts`
+5. Build & Deploy
+
+## Live Projects
+
+| Project | URL |
+|---------|-----|
+| Körting Analyse | https://koerting-analyse.pages.dev |
+
+---
+
+*Powered by [jeremAIah](https://jeremaiah.ai) and [Quartz](https://quartz.jzhao.xyz/)*
